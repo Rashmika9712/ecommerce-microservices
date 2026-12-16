@@ -4,14 +4,14 @@
     <Project Path="src/BuildingBlocks/BuildingBlocks.csproj" />
   </Folder>
   <Folder Name="/src/Services/" />
-  <Folder Name="/src/Services/Inventory/">
-    <Project Path="src/Services/Inventory/Inventory.Api/Inventory.Api.csproj" />
+  <Folder Name="/src/Services/InventoryService/">
+    <Project Path="src/Services/InventoryService/InventoryService.Api/InventoryService.Api.csproj" Id="639cedcb-efc3-4f05-9bff-c350ef865c8b" />
   </Folder>
-  <Folder Name="/src/Services/Order/">
-    <Project Path="src/Services/Order/Order.Api/Order.Api.csproj" />
+  <Folder Name="/src/Services/OrderService/">
+    <Project Path="src/Services/OrderService/OrderService.Api/OrderService.Api.csproj" Id="c972b473-40cd-4474-b615-c070feb8e6a4" />
   </Folder>
-  <Folder Name="/src/Services/Product/">
-    <Project Path="src/Services/Product/Product.Api/Product.Api.csproj" />
+  <Folder Name="/src/Services/ProductService/">
+    <Project Path="src/Services/ProductService/ProductService.Api/ProductService.Api.csproj" Id="2c3f2736-4bdc-4001-bc3e-5e96adeea5c8" />
   </Folder>
   <Folder Name="/tests/">
     <Project Path="tests/Inventory.UnitTests/Inventory.UnitTests.csproj" />
