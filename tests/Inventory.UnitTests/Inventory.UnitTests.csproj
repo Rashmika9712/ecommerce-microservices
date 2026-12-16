@@ -19,7 +19,7 @@
   </ItemGroup>
 
   <ItemGroup>
-    <ProjectReference Include="..\..\src\Services\Inventory\Inventory.Api\Inventory.Api.csproj" />
+    <ProjectReference Include="..\..\src\Services\InventoryService\InventoryService.Api\InventoryService.Api.csproj" />
   </ItemGroup>
 
   <ItemGroup>
